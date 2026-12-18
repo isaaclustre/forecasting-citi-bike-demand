@@ -354,3 +354,4 @@ than opened as a file.
 
 **Isaac Lustre**, Applied Mathematics, University of Southern California.
 https://www.linkedin.com/in/isaac-lustre-548a71318/
+https://github.com/isaaclustre/forecasting-citi-bike-demand
