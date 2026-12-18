@@ -1,8 +1,8 @@
 # How Many Bikes Should Each Station Start the Hour With?
 
-Tableau Dashboard: [TABLEAU_PUBLIC_URL]
+Tableau Dashboard: https://public.tableau.com/app/profile/isaac.lustre/viz/CitiBikeStationDemandPlanner/Dashboard#1
 
-Interactive Map: [GITHUB_PAGES_URL]
+Interactive Map: https://isaaclustre.github.io/forecasting-citi-bike-demand/
 
 <p align="center">
   <a href="[TABLEAU_PUBLIC_URL]">
