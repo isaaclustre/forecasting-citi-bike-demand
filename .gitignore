@@ -1,0 +1,31 @@
+# ---- Raw data (large; re-download using the README) ----
+data/raw/
+
+# ---- Large processed files (rebuilt by the notebook) ----
+data/processed/map/recommendations_month_*.csv
+data/processed/tableau/recommendations.csv
+data/processed/modelB.txt
+
+# ---- Python / Jupyter ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.virtual_documents/
+
+# ---- Secrets and local settings ----
+.env
+*.pgpass
+
+# ---- Editors and IDEs (DataGrip / JetBrains, VS Code) ----
+.idea/
+.vscode/
+.Rhistory
+
+# ---- macOS ----
+.DS_Store
+
+# ---- Compressed downloads ----
+*.zip
+*.gz

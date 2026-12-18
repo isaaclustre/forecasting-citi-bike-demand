@@ -1,0 +1,7 @@
+weather,,coverage,avg_bikes,pinball_loss,avg_shortfall_when_short,hours
+Clear,Baseline,0.9201,2.2351,0.2824,2.0085,16680179.0
+Clear,Model A,0.9206,2.1926,0.2758,1.9905,16680179.0
+Clear,Model B,0.9549,2.7999,0.2872,2.4133,16680179.0
+Rain,Baseline,0.9077,1.3219,0.2315,1.7007,990178.0
+Rain,Model A,0.9297,1.3316,0.1931,1.6732,990178.0
+Rain,Model B,0.9667,1.9936,0.2086,2.0094,990178.0

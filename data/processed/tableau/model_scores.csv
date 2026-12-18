@@ -1,0 +1,19 @@
+model,slice_type,slice,coverage,avg_bikes,pinball
+Baseline,Overall,All hours,0.915,2.255,0.29
+Model A,Overall,All hours,0.922,2.293,0.281
+Model B,Overall,All hours,0.917,2.252,0.305
+Baseline,Weather,Clear,0.916,,0.295
+Model A,Weather,Clear,0.92,,0.287
+Model B,Weather,Clear,0.915,,0.313
+Baseline,Weather,Rain,0.914,1.35,0.226
+Model A,Weather,Rain,0.938,1.445,0.193
+Model B,Weather,Rain,0.939,,0.204
+Baseline,Tier,High,0.893,,
+Model A,Tier,High,0.899,,
+Model B,Tier,High,0.887,,
+Baseline,Tier,Medium,0.915,,
+Model A,Tier,Medium,0.922,,
+Model B,Tier,Medium,0.916,,
+Baseline,Tier,Low,0.939,,
+Model A,Tier,Low,0.944,,
+Model B,Tier,Low,0.947,,
