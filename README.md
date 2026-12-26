@@ -5,7 +5,7 @@ Tableau Dashboard: https://public.tableau.com/app/profile/isaac.lustre/viz/CitiB
 Interactive Map: https://isaaclustre.github.io/forecasting-citi-bike-demand/
 
 <p align="center">
-  <a href="[TABLEAU_PUBLIC_URL]">
+  <a href="https://public.tableau.com/app/profile/isaac.lustre/viz/CitiBikeStationDemandPlanner/Dashboard#1">
     <img src="assets/preview.png" alt="Dashboard preview" width="800">
   </a>
 </p>
